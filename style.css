@@ -34,7 +34,7 @@ details p{padding:0 20px 18px;color:#4d5a7d}
 .snapshot{border:1px solid #dbe3f3;border-top:8px solid #f5a800;border-radius:16px;padding:30px;box-shadow:0 18px 45px #0b1f5214}.snapshot ol{margin-left:22px}.snapshot li{padding:12px 0;border-bottom:1px dashed #dbe3f3}
 .when{display:block;font-size:13px;font-weight:700;color:#865400}
 .prose h2{font-size:22px;margin:28px 0 8px}.prose h2:first-child{margin-top:0}.prose ul{margin:8px 0 0 20px}.prose p+p{margin-top:14px}
-.poster{display:block;width:100%;max-width:400px;height:auto;margin:0 auto;border-radius:18px;box-shadow:0 24px 60px #0b1f5233}
+.poster{display:block;width:100%;max-width:340px;height:auto;margin:0 auto;border-radius:18px;box-shadow:0 24px 60px #0b1f5233}
 .product{text-align:center}.price{text-align:center;margin:22px 0}
 .price s{font-size:26px;color:#6b7592;text-decoration-color:#c62828;text-decoration-thickness:3px;margin-right:14px}
 .price strong{font-size:46px;color:#0b1f52}.price .offer{font-weight:700;font-size:18px;color:#865400}
@@ -62,7 +62,7 @@ h1{font-size:29px;line-height:1.18}h2{font-size:22px;margin-bottom:16px}
 .hero .actions{order:2;margin-top:4px;width:100%}
 .hero .note{order:3}
 .actions .btn{width:100%;text-align:center}
-.poster{max-width:300px;border-radius:14px;box-shadow:0 14px 34px #0b1f5230}
+.poster{max-width:210px;border-radius:12px;box-shadow:0 14px 34px #0b1f5230}
 .price{margin:16px 0}.price s{font-size:21px;margin-right:10px}.price strong{font-size:38px}.price .offer{font-size:16px}
 .snapshot{padding:20px 14px;text-align:center}
 .prose ul,.prose ol{margin-left:20px}
