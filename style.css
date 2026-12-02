@@ -69,3 +69,16 @@ h1{font-size:29px;line-height:1.18}h2{font-size:22px;margin-bottom:16px}
 footer{padding:26px 18px}footer nav{gap:2px 18px}footer nav a{display:inline-block;padding:8px 0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.catalogue-intro{padding-top:26px;padding-bottom:26px}.catalogue-grid{align-items:stretch}
+.catalogue-card{display:flex;flex-direction:column;gap:14px;padding:26px}
+.catalogue-card h2{font-size:24px;line-height:1.2;margin:0}
+.catalogue-card ul{font-size:16px;margin-top:0}.catalogue-card li{margin-bottom:6px}
+.catalogue-status{align-self:flex-start;font-size:14px;font-weight:700;background:#eef3fc;color:#254879;padding:5px 11px;border-radius:20px}
+.catalogue-status.ready{background:#e6f5ec;color:#22623b}
+.catalogue-price{font-size:34px;font-weight:800;color:#0b1f52!important;line-height:1.2}
+.catalogue-price span{display:block;font-size:16px;font-weight:400;margin-top:6px;color:#4d5a7d}
+.catalogue-date{font-size:16px}.catalogue-link{display:inline-block;margin-top:auto;padding-top:12px;font-weight:700}
+.catalogue-summary{padding:24px;border:1px solid #dbe3f3;background:#f2f6fd;border-radius:14px}
+.catalogue-summary p{margin-top:16px}
+@media(max-width:760px){.catalogue-card{padding:22px}.catalogue-card h2{font-size:23px}}
