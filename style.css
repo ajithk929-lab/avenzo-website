@@ -101,3 +101,5 @@ footer{padding:26px 18px}footer nav{gap:2px 18px}footer nav a{display:inline-blo
 .catalogue-poster{aspect-ratio:1/1;object-position:top}
 .detail-cover{max-width:440px}.detail-cover img{aspect-ratio:1/1;object-fit:cover;object-position:top}
 @media(max-width:760px){.detail-cover{max-width:320px}}
+
+.catalogue-card .btn.small{margin-left:12px;display:inline-block}
